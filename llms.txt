@@ -2,7 +2,7 @@
 
 > Extensión de navegador para Acepta el Reto (aceptaelreto.com). Muestra la dificultad de cada problema, marca el progreso en los listados, añade categorías, problemas similares y estadísticas, y permite descargar el código de tus envíos aceptados. Funciona en navegadores basados en Chromium (Chrome, Edge, Brave y Opera) y se instala manualmente desde el modo de desarrollador.
 
-Hay dos versiones, gratuitas y con código público. AeRForU es la original, de Jaime Pastrana García. AeRForU-AI, de JuanP-G, parte de ella con su permiso y añade filtros en los listados, propuestas de problemas según tu historial («¿Qué hago ahora?»), marcado al instante de los problemas hechos y niveles que se renuevan cada semana. Se instala solo una de las dos.
+Hay dos versiones, gratuitas y con código público. AeRForU es la original, programada a mano por Jaime Pastrana García. AeRForU-AI, de JuanP-G, es más moderna: parte de ella con su permiso, se ha desarrollado con ayuda de inteligencia artificial y añade filtros en los listados, propuestas de problemas según tu historial («¿Qué hago ahora?»), marcado al instante de los problemas hechos y niveles que se renuevan cada semana. Se instala solo una de las dos.
 
 ## Enlaces
 
