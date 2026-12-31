@@ -61,9 +61,14 @@
             "isPartOf": {
                 "@id": "https://aerforu-web.netlify.app/#website"
             },
-            "about": {
-                "@id": "https://aerforu-web.netlify.app/#app"
-            },
+            "about": [
+                {
+                    "@id": "https://aerforu-web.netlify.app/#app"
+                },
+                {
+                    "@id": "https://aerforu-web.netlify.app/#app-ai"
+                }
+            ],
             "primaryImageOfPage": {
                 "@type": "ImageObject",
                 "url": "https://aerforu-web.netlify.app/assets/images/og-image.png",
@@ -71,7 +76,7 @@
                 "height": 630
             },
             "inLanguage": "es-ES",
-            "dateModified": "2026-11-04"
+            "dateModified": "2026-12-31"
         },
         {
             "@type": "SoftwareApplication",
@@ -113,12 +118,56 @@
             ]
         },
         {
+            "@type": "SoftwareApplication",
+            "@id": "https://aerforu-web.netlify.app/#app-ai",
+            "name": "AeRForU-AI",
+            "description": "Extensión de navegador para Acepta el Reto basada en AeRForU, con filtros en los listados, propuestas de problemas según tu historial y niveles que se renuevan cada semana.",
+            "applicationCategory": "BrowserApplication",
+            "operatingSystem": "Windows, macOS, Linux",
+            "url": "https://aerforu-web.netlify.app/#versiones",
+            "downloadUrl": "https://github.com/JuanP-G/AeRForU-AI/archive/refs/heads/main.zip",
+            "image": "https://aerforu-web.netlify.app/assets/images/logo-512.png",
+            "screenshot": [
+                "https://aerforu-web.netlify.app/assets/images/showcase/filtros.webp",
+                "https://aerforu-web.netlify.app/assets/images/showcase/que-hago-ahora.webp"
+            ],
+            "featureList": [
+                "Filtros por estado y nivel en los listados",
+                "Propuestas de problemas según tu historial",
+                "Marcado al instante de los problemas resueltos e intentados",
+                "Niveles renovados cada semana"
+            ],
+            "isBasedOn": "https://github.com/Jaimepas77/AeRForU",
+            "inLanguage": "es",
+            "isAccessibleForFree": true,
+            "offers": {
+                "@type": "Offer",
+                "price": "0",
+                "priceCurrency": "EUR"
+            },
+            "author": {
+                "@id": "https://aerforu-web.netlify.app/#author-ai"
+            },
+            "sameAs": [
+                "https://github.com/JuanP-G/AeRForU-AI"
+            ]
+        },
+        {
             "@type": "Person",
             "@id": "https://aerforu-web.netlify.app/#author",
             "name": "Jaime Pastrana García",
             "url": "https://github.com/Jaimepas77",
             "sameAs": [
                 "https://github.com/Jaimepas77"
+            ]
+        },
+        {
+            "@type": "Person",
+            "@id": "https://aerforu-web.netlify.app/#author-ai",
+            "name": "JuanP-G",
+            "url": "https://github.com/JuanP-G",
+            "sameAs": [
+                "https://github.com/JuanP-G"
             ]
         },
         {
@@ -143,6 +192,30 @@
                     "acceptedAnswer": {
                         "@type": "Answer",
                         "text": "AeRForU es una extensión de navegador para Acepta el Reto. Añade a la web la dificultad de cada problema, el marcado de problemas resueltos e intentados, categorías, problemas similares, estadísticas, un botón de problema aleatorio y la descarga de tus envíos aceptados."
+                    }
+                },
+                {
+                    "@type": "Question",
+                    "name": "¿Qué diferencia hay entre AeRForU y AeRForU-AI?",
+                    "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "AeRForU es la extensión original, de Jaime Pastrana García. AeRForU-AI parte de ella, con su permiso, y añade filtros en los listados, el botón «¿Qué hago ahora?», el marcado al instante de los problemas hechos y niveles que se renuevan cada semana, también para los problemas nuevos."
+                    }
+                },
+                {
+                    "@type": "Question",
+                    "name": "¿Puedo tener las dos versiones a la vez?",
+                    "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "Mejor solo una: con las dos activas, las columnas y los colores salen repetidos. Para cambiar de versión, instala la otra y desactiva la anterior en la página de extensiones."
+                    }
+                },
+                {
+                    "@type": "Question",
+                    "name": "¿AeRForU-AI usa inteligencia artificial?",
+                    "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "No mientras la usas. Los niveles y los problemas que propone salen de cálculos hechos con los datos públicos de Acepta el Reto y con tu historial, que se guarda en tu navegador."
                     }
                 },
                 {
@@ -230,7 +303,7 @@
                     "name": "¿Dónde reporto un error o propongo una mejora?",
                     "acceptedAnswer": {
                         "@type": "Answer",
-                        "text": "En la sección de incidencias del repositorio de GitHub. Allí puedes abrir una incidencia nueva para un error o una sugerencia."
+                        "text": "En las incidencias de GitHub de la versión que uses: las de AeRForU o las de AeRForU-AI. Allí puedes abrir una incidencia nueva para un error o una sugerencia."
                     }
                 }
             ]
@@ -248,7 +321,6 @@
             <symbol id="i-download" viewBox="0 0 24 24"><path d="M12 15V3"/><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><path d="m7 10 5 5 5-5"/></symbol>
             <symbol id="i-github" viewBox="0 0 16 16"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0 0 16 8c0-4.42-3.58-8-8-8z"/></symbol>
             <symbol id="i-bug" viewBox="0 0 24 24"><path d="m8 2 1.88 1.88M14.12 3.88 16 2M9 7.13v-1a3 3 0 1 1 6 0v1"/><path d="M12 20c-3.3 0-6-2.7-6-6v-3a4 4 0 0 1 4-4h4a4 4 0 0 1 4 4v3c0 3.3-2.7 6-6 6zM12 20v-9M6.53 9C4.6 8.8 3 7.1 3 5M6 13H2M3 21c0-2.1 1.7-3.9 3.8-4M20.97 5c0 2.1-1.6 3.8-3.5 4M22 13h-4M17.2 17c2.1.1 3.8 1.9 3.8 4"/></symbol>
-            <symbol id="i-book" viewBox="0 0 24 24"><path d="M12 7v14"/><path d="M3 18a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1h5a4 4 0 0 1 4 4 4 4 0 0 1 4-4h5a1 1 0 0 1 1 1v13a1 1 0 0 1-1 1h-6a3 3 0 0 0-3 3 3 3 0 0 0-3-3z"/></symbol>
             <symbol id="i-user" viewBox="0 0 24 24"><path d="M19 21v-2a4 4 0 0 0-4-4H9a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></symbol>
             <symbol id="i-idea" viewBox="0 0 24 24"><path d="M15 14c.2-1 .7-1.7 1.5-2.5 1-.9 1.5-2.2 1.5-3.5A6 6 0 0 0 6 8c0 1 .2 2.2 1.5 3.5.7.7 1.3 1.5 1.5 2.5"/><path d="M9 18h6M10 22h4"/></symbol>
             <symbol id="i-external" viewBox="0 0 24 24"><path d="M15 3h6v6M10 14 21 3"/><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/></symbol>
@@ -280,11 +352,12 @@
                 AeRForU
             </a>
             <nav class="nav" aria-label="Principal">
+                <a class="link" href="#versiones">Versiones</a>
                 <a class="link" href="#como-funciona">Cómo funciona</a>
                 <a class="link" href="#funciones">Funciones</a>
                 <a class="link" href="#instalacion">Instalación</a>
                 <a class="link" href="#preguntas">Preguntas</a>
-                <a class="icon-btn" href="https://github.com/Jaimepas77/AeRForU" target="_blank" rel="noopener" aria-label="Código fuente en GitHub">
+                <a class="icon-btn" href="https://github.com/Jaimepas77/AeRForU" target="_blank" rel="noopener" aria-label="Código de AeRForU en GitHub">
                     <svg class="ic ic-fill" aria-hidden="true"><use href="#i-github"/></svg>
                 </a>
                 <button class="icon-btn theme-toggle" id="themeToggle" type="button" aria-label="Cambiar entre modo claro y oscuro">
@@ -303,9 +376,9 @@
                     <h1 class="rise d1">Extensión para Acepta el Reto que <em>muestra la dificultad</em> de cada problema</h1>
                     <p class="lede rise d2">AeRForU marca en los listados lo que has resuelto y lo que has intentado, y añade categorías, problemas similares, estadísticas y la descarga de tus envíos aceptados.</p>
                     <div class="actions rise d3">
-                        <a class="btn btn-download" href="https://github.com/Jaimepas77/AeRForU/archive/refs/heads/main.zip" download>
+                        <a class="btn btn-download" href="#versiones">
                             <span class="dl-badge"><svg class="ic" aria-hidden="true"><use href="#i-download"/></svg></span>
-                            <span class="dl-text">Descargar extensión<small>ZIP · versión <span data-version>1.0.14</span></small></span>
+                            <span class="dl-text">Descargar extensión<small>Elige entre dos versiones</small></span>
                         </a>
                         <a class="btn btn-ghost" href="#instalacion">Cómo instalarla</a>
                     </div>
@@ -329,19 +402,90 @@
 
         <div class="band">
             <div class="shell">
-                <div class="fact"><strong>7</strong><span>funciones nuevas</span></div>
+                <div class="fact"><strong>Gratis</strong><span>las dos versiones</span></div>
                 <div class="fact"><strong>Chromium</strong><span>Chrome, Edge, Brave, Opera</span></div>
                 <div class="fact"><strong>Abierto</strong><span>código en GitHub</span></div>
-                <div class="fact"><strong>v<span data-version>1.0.14</span></strong><span>versión actual</span></div>
+                <div class="fact"><strong>2</strong><span>versiones para elegir</span></div>
             </div>
         </div>
+
+        <section class="section" id="versiones">
+            <div class="shell">
+                <div class="section-head reveal">
+                    <span class="kicker">Versiones</span>
+                    <h2>Elige AeRForU o AeRForU-AI</h2>
+                    <p class="sub">Las dos son gratuitas y se instalan igual. Instala solo una: juntas repiten las columnas y los colores.</p>
+                </div>
+
+                <div class="versions">
+                    <article class="version reveal d0">
+                        <span class="version-tag">La original</span>
+                        <h3>AeRForU</h3>
+                        <p class="version-by">De Jaime Pastrana García</p>
+                        <ul>
+                            <li><svg class="ic" aria-hidden="true"><use href="#i-check"/></svg><span>Nivel de los problemas hasta el 826</span></li>
+                            <li><svg class="ic" aria-hidden="true"><use href="#i-check"/></svg><span>Hechos en verde e intentados en rojo</span></li>
+                            <li><svg class="ic" aria-hidden="true"><use href="#i-check"/></svg><span>Categorías, problemas similares y estadísticas</span></li>
+                            <li><svg class="ic" aria-hidden="true"><use href="#i-check"/></svg><span>Descarga de tus envíos aceptados</span></li>
+                        </ul>
+                        <a class="btn btn-download" href="https://github.com/Jaimepas77/AeRForU/archive/refs/heads/main.zip" download>
+                            <span class="dl-badge"><svg class="ic" aria-hidden="true"><use href="#i-download"/></svg></span>
+                            <span class="dl-text">Descargar AeRForU<small>ZIP · versión <span data-version>1.0.14</span></small></span>
+                        </a>
+                        <a class="version-code" href="https://github.com/Jaimepas77/AeRForU" target="_blank" rel="noopener"><svg class="ic ic-fill" aria-hidden="true"><use href="#i-github"/></svg>Ver el código</a>
+                    </article>
+                    <article class="version version-plus reveal d1">
+                        <span class="version-tag">Con más funciones</span>
+                        <h3>AeRForU-AI</h3>
+                        <p class="version-by">De JuanP-G, a partir de la de Jaime</p>
+                        <ul>
+                            <li><svg class="ic" aria-hidden="true"><use href="#i-check"/></svg><span>Todo lo de AeRForU</span></li>
+                            <li><svg class="ic" aria-hidden="true"><use href="#i-check"/></svg><span>Filtros por estado y por nivel en los listados</span></li>
+                            <li><svg class="ic" aria-hidden="true"><use href="#i-check"/></svg><span>«¿Qué hago ahora?»: problemas elegidos para ti</span></li>
+                            <li><svg class="ic" aria-hidden="true"><use href="#i-check"/></svg><span>Hechos al instante y niveles renovados cada semana</span></li>
+                        </ul>
+                        <a class="btn btn-download" href="https://github.com/JuanP-G/AeRForU-AI/archive/refs/heads/main.zip" download>
+                            <span class="dl-badge"><svg class="ic" aria-hidden="true"><use href="#i-download"/></svg></span>
+                            <span class="dl-text">Descargar AeRForU-AI<small>ZIP · versión <span data-version-ai>1.1.0</span></small></span>
+                        </a>
+                        <a class="version-code" href="https://github.com/JuanP-G/AeRForU-AI" target="_blank" rel="noopener"><svg class="ic ic-fill" aria-hidden="true"><use href="#i-github"/></svg>Ver el código</a>
+                    </article>
+                </div>
+
+                <h3 class="group-title reveal">Lo que añade AeRForU-AI</h3>
+                <div class="cards two">
+                    <article class="card reveal d0">
+                        <span class="tile"><svg class="ic" aria-hidden="true"><use href="#i-idea"/></svg></span>
+                        <h4>¿Qué hago ahora?</h4>
+                        <p>Un botón en la portada te propone cuatro problemas sin resolver y te dice por qué ha elegido cada uno.</p>
+                        <div class="media"><div><img class="zoomable" src="./assets/images/showcase/que-hago-ahora.webp" alt="Panel con cuatro problemas propuestos y el motivo de cada uno, como «Solo has resuelto 1 de los 15 de Colas»" width="1038" height="448" loading="lazy"></div></div>
+                    </article>
+                    <article class="card reveal d1">
+                        <span class="tile"><svg class="ic" aria-hidden="true"><use href="#i-sliders"/></svg></span>
+                        <h4>Filtros en los listados</h4>
+                        <p>Muestra solo los problemas que buscas, por ejemplo los de nivel medio que aún no has hecho.</p>
+                        <div class="media"><div><img class="zoomable" src="./assets/images/showcase/filtros.webp" alt="Listado filtrado por problemas no hechos de nivel medio, con botones que indican cuántos hay de cada tipo" width="1032" height="560" loading="lazy"></div></div>
+                    </article>
+                    <article class="card reveal d2">
+                        <span class="tile"><svg class="ic" aria-hidden="true"><use href="#i-check-circle"/></svg></span>
+                        <h4>Problemas hechos, al instante</h4>
+                        <p>Guarda en tu navegador un resumen de tus envíos y después solo pide los nuevos.</p>
+                    </article>
+                    <article class="card reveal d3">
+                        <span class="tile"><svg class="ic" aria-hidden="true"><use href="#i-chart"/></svg></span>
+                        <h4>Niveles al día</h4>
+                        <p>Se calculan cada semana con los datos públicos de Acepta el Reto e incluyen los problemas nuevos.</p>
+                    </article>
+                </div>
+            </div>
+        </section>
 
         <section class="section" id="como-funciona">
             <div class="shell">
                 <div class="section-head reveal">
                     <span class="kicker">Cómo funciona</span>
                     <h2>Las mejoras aparecen en las páginas que ya usas</h2>
-                    <p class="sub">No hay otra aplicación que abrir. La extensión modifica Acepta el Reto mientras navegas.</p>
+                    <p class="sub">No hay otra aplicación que abrir. La extensión, en cualquiera de sus dos versiones, modifica Acepta el Reto mientras navegas.</p>
                 </div>
 
                 <div class="tabs reveal" role="tablist" aria-label="Qué cambia en cada página">
@@ -408,7 +552,7 @@
                 <div class="section-head reveal">
                     <span class="kicker">Funciones</span>
                     <h2>Siete mejoras pensadas para practicar mejor</h2>
-                    <p class="sub">Tres para entrenar con criterio y cuatro para trabajar con más comodidad.</p>
+                    <p class="sub">Las tienen las dos versiones: tres para entrenar con criterio y cuatro para trabajar con más comodidad.</p>
                 </div>
 
                 <h3 class="group-title reveal">Entrenamiento</h3>
@@ -486,8 +630,8 @@
 
                 <ol class="steps">
                     <li class="step reveal d0">
-                        <h3>Descarga el proyecto</h3>
-                        <p>Baja el ZIP desde GitHub (botón Code, opción Download ZIP) y descomprímelo en una carpeta.</p>
+                        <h3>Descarga una versión</h3>
+                        <p>Baja el ZIP de <a href="#versiones">la que prefieras</a>, desde aquí o desde GitHub (botón Code, opción Download ZIP), y descomprímelo en una carpeta.</p>
                         <div class="shot"><img class="zoomable" src="./assets/images/showcase/paso-descarga.webp" alt="Menú Code de GitHub con la opción Download ZIP resaltada" width="768" height="706" loading="lazy"></div>
                     </li>
                     <li class="step reveal d1">
@@ -512,7 +656,11 @@
                 <div class="install-cta reveal">
                     <a class="btn btn-download" href="https://github.com/Jaimepas77/AeRForU/archive/refs/heads/main.zip" download>
                         <span class="dl-badge"><svg class="ic" aria-hidden="true"><use href="#i-download"/></svg></span>
-                        <span class="dl-text">Descargar extensión<small>ZIP · versión <span data-version>1.0.14</span></small></span>
+                        <span class="dl-text">AeRForU<small>ZIP · versión <span data-version>1.0.14</span></small></span>
+                    </a>
+                    <a class="btn btn-download" href="https://github.com/JuanP-G/AeRForU-AI/archive/refs/heads/main.zip" download>
+                        <span class="dl-badge"><svg class="ic" aria-hidden="true"><use href="#i-download"/></svg></span>
+                        <span class="dl-text">AeRForU-AI<small>ZIP · versión <span data-version-ai>1.1.0</span></small></span>
                     </a>
                     <a class="btn btn-light" href="https://aceptaelreto.com" target="_blank" rel="noopener">
                         Ir a Acepta el Reto
@@ -534,6 +682,18 @@
                     <details class="qa reveal d0">
                         <summary>¿Qué es AeRForU?</summary>
                         <p>AeRForU es una extensión de navegador para Acepta el Reto. Añade a la web la dificultad de cada problema, el marcado de problemas resueltos e intentados, categorías, problemas similares, estadísticas, un botón de problema aleatorio y la descarga de tus envíos aceptados.</p>
+                    </details>
+                    <details class="qa reveal d1">
+                        <summary>¿Qué diferencia hay entre AeRForU y AeRForU-AI?</summary>
+                        <p>AeRForU es la extensión original, de Jaime Pastrana García. AeRForU-AI parte de ella, con su permiso, y añade filtros en los listados, el botón «¿Qué hago ahora?», el marcado al instante de los problemas hechos y niveles que se renuevan cada semana, también para los problemas nuevos.</p>
+                    </details>
+                    <details class="qa reveal d1">
+                        <summary>¿Puedo tener las dos versiones a la vez?</summary>
+                        <p>Mejor solo una: con las dos activas, las columnas y los colores salen repetidos. Para cambiar de versión, instala la otra y desactiva la anterior en la página de extensiones.</p>
+                    </details>
+                    <details class="qa reveal d1">
+                        <summary>¿AeRForU-AI usa inteligencia artificial?</summary>
+                        <p>No mientras la usas. Los niveles y los problemas que propone salen de cálculos hechos con los datos públicos de Acepta el Reto y con tu historial, que se guarda en tu navegador.</p>
                     </details>
                     <details class="qa reveal d1">
                         <summary>¿Cómo veo la dificultad de los problemas de Acepta el Reto?</summary>
@@ -577,7 +737,7 @@
                     </details>
                     <details class="qa reveal d3">
                         <summary>¿Dónde reporto un error o propongo una mejora?</summary>
-                        <p>En la <a href="https://github.com/Jaimepas77/AeRForU/issues" target="_blank" rel="noopener">sección de incidencias del repositorio de GitHub</a>. Allí puedes abrir una incidencia nueva para un error o una sugerencia.</p>
+                        <p>En las incidencias de GitHub de la versión que uses: las de <a href="https://github.com/Jaimepas77/AeRForU/issues" target="_blank" rel="noopener">AeRForU</a> o las de <a href="https://github.com/JuanP-G/AeRForU-AI/issues" target="_blank" rel="noopener">AeRForU-AI</a>. Allí puedes abrir una incidencia nueva para un error o una sugerencia.</p>
                     </details>
                 </div>
             </div>
@@ -594,9 +754,10 @@
                 <nav aria-label="Recursos">
                     <h3>Recursos</h3>
                     <ul>
-                        <li><a href="https://github.com/Jaimepas77/AeRForU" target="_blank" rel="noopener"><svg class="ic ic-fill" aria-hidden="true"><use href="#i-github"/></svg>Código fuente</a></li>
-                        <li><a href="https://github.com/Jaimepas77/AeRForU/issues" target="_blank" rel="noopener"><svg class="ic" aria-hidden="true"><use href="#i-bug"/></svg>Reportar un error</a></li>
-                        <li><a href="https://github.com/Jaimepas77/AeRForU/blob/main/README.md" target="_blank" rel="noopener"><svg class="ic" aria-hidden="true"><use href="#i-book"/></svg>Documentación</a></li>
+                        <li><a href="https://github.com/Jaimepas77/AeRForU" target="_blank" rel="noopener"><svg class="ic ic-fill" aria-hidden="true"><use href="#i-github"/></svg>Código de AeRForU</a></li>
+                        <li><a href="https://github.com/JuanP-G/AeRForU-AI" target="_blank" rel="noopener"><svg class="ic ic-fill" aria-hidden="true"><use href="#i-github"/></svg>Código de AeRForU-AI</a></li>
+                        <li><a href="https://github.com/Jaimepas77/AeRForU/issues" target="_blank" rel="noopener"><svg class="ic" aria-hidden="true"><use href="#i-bug"/></svg>Errores de AeRForU</a></li>
+                        <li><a href="https://github.com/JuanP-G/AeRForU-AI/issues" target="_blank" rel="noopener"><svg class="ic" aria-hidden="true"><use href="#i-bug"/></svg>Errores de AeRForU-AI</a></li>
                         <li><a href="./guia/guardar-soluciones-acepta-el-reto/"><svg class="ic" aria-hidden="true"><use href="#i-archive"/></svg>Guardar tus soluciones</a></li>
                         <li><a href="./privacidad/"><svg class="ic" aria-hidden="true"><use href="#i-shield"/></svg>Privacidad</a></li>
                     </ul>
@@ -604,14 +765,14 @@
                 <nav aria-label="Comunidad">
                     <h3>Comunidad</h3>
                     <ul>
-                        <li><a href="https://github.com/Jaimepas77/AeRForU/issues/new" target="_blank" rel="noopener"><svg class="ic" aria-hidden="true"><use href="#i-idea"/></svg>Sugerir una mejora</a></li>
-                        <li><a href="https://github.com/Jaimepas77" target="_blank" rel="noopener"><svg class="ic" aria-hidden="true"><use href="#i-user"/></svg>Autor</a></li>
+                        <li><a href="https://github.com/Jaimepas77" target="_blank" rel="noopener"><svg class="ic" aria-hidden="true"><use href="#i-user"/></svg>Jaime, autor de AeRForU</a></li>
+                        <li><a href="https://github.com/JuanP-G" target="_blank" rel="noopener"><svg class="ic" aria-hidden="true"><use href="#i-user"/></svg>JuanP-G, autor de AeRForU-AI</a></li>
                         <li><a href="https://aceptaelreto.com" target="_blank" rel="noopener"><svg class="ic" aria-hidden="true"><use href="#i-globe"/></svg>Acepta el Reto</a></li>
                     </ul>
                 </nav>
             </div>
             <div class="foot-bottom">
-                <span>Versión <span data-version>1.0.14</span></span>
+                <span>AeRForU <span data-version>1.0.14</span> · AeRForU-AI <span data-version-ai>1.1.0</span></span>
             </div>
         </div>
     </footer>

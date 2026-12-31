@@ -1,8 +1,8 @@
 # AeRForU Website
 
-Sitio web de **AeRForU**, extensión para [Acepta el Reto](https://aceptaelreto.com).
+Sitio web de **AeRForU** y **AeRForU-AI**, extensiones para [Acepta el Reto](https://aceptaelreto.com).
 
-Web publicada: [aerforu-web.netlify.app](https://aerforu-web.netlify.app/) · Extensión: [Jaimepas77/AeRForU](https://github.com/Jaimepas77/AeRForU)
+Web publicada: [aerforu-web.netlify.app](https://aerforu-web.netlify.app/) · Extensiones: [Jaimepas77/AeRForU](https://github.com/Jaimepas77/AeRForU) y [JuanP-G/AeRForU-AI](https://github.com/JuanP-G/AeRForU-AI)
 
 ## Tecnología
 

@@ -3,7 +3,7 @@
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://aerforu-web.netlify.app/</loc>
-    <lastmod>2026-11-04</lastmod>
+    <lastmod>2026-12-31</lastmod>
     <image:image>
       <image:loc>https://aerforu-web.netlify.app/assets/images/showcase/lista.webp</image:loc>
       <image:title>Listado de problemas con progreso marcado por colores</image:title>
@@ -16,10 +16,18 @@
       <image:loc>https://aerforu-web.netlify.app/assets/images/showcase/estadisticas.webp</image:loc>
       <image:title>Estadísticas de un problema con su nivel</image:title>
     </image:image>
+    <image:image>
+      <image:loc>https://aerforu-web.netlify.app/assets/images/showcase/que-hago-ahora.webp</image:loc>
+      <image:title>Problemas propuestos por AeRForU-AI</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://aerforu-web.netlify.app/assets/images/showcase/filtros.webp</image:loc>
+      <image:title>Filtros por estado y nivel de AeRForU-AI</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://aerforu-web.netlify.app/guia/guardar-soluciones-acepta-el-reto/</loc>
-    <lastmod>2026-11-04</lastmod>
+    <lastmod>2026-12-31</lastmod>
     <image:image>
       <image:loc>https://aerforu-web.netlify.app/assets/images/showcase/descarga.webp</image:loc>
       <image:title>Botón Download AC Submissions de la extensión AeRForU</image:title>
@@ -27,6 +35,6 @@
   </url>
   <url>
     <loc>https://aerforu-web.netlify.app/privacidad/</loc>
-    <lastmod>2026-11-04</lastmod>
+    <lastmod>2026-12-31</lastmod>
   </url>
 </urlset>

@@ -154,18 +154,23 @@ function initCopy() {
     });
 }
 
-/* ---------- Versión actual de la extensión ---------- */
-async function initVersion() {
-    const targets = $$('[data-version]');
+/* ---------- Versión actual de cada extensión ---------- */
+async function showVersion(repo, selector) {
+    const targets = $$(selector);
     if (!targets.length) return;
     try {
-        const res = await fetch('https://raw.githubusercontent.com/Jaimepas77/AeRForU/main/manifest.json');
+        const res = await fetch(`https://raw.githubusercontent.com/${repo}/main/manifest.json`);
         if (!res.ok) return;
         const { version } = await res.json();
         if (/^\d+(\.\d+)*$/.test(version)) targets.forEach((el) => { el.textContent = version; });
     } catch (e) {
         /* se queda la versión escrita en el HTML */
     }
+}
+
+function initVersion() {
+    showVersion('Jaimepas77/AeRForU', '[data-version]');
+    showVersion('JuanP-G/AeRForU-AI', '[data-version-ai]');
 }
 
 // initReveal va primero: si algo falla despues, el contenido sigue visible.

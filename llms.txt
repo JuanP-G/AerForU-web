@@ -2,10 +2,13 @@
 
 > Extensión de navegador para Acepta el Reto (aceptaelreto.com). Muestra la dificultad de cada problema, marca el progreso en los listados, añade categorías, problemas similares y estadísticas, y permite descargar el código de tus envíos aceptados. Funciona en navegadores basados en Chromium (Chrome, Edge, Brave y Opera) y se instala manualmente desde el modo de desarrollador.
 
+Hay dos versiones, gratuitas y con código público. AeRForU es la original, de Jaime Pastrana García. AeRForU-AI, de JuanP-G, parte de ella con su permiso y añade filtros en los listados, propuestas de problemas según tu historial («¿Qué hago ahora?»), marcado al instante de los problemas hechos y niveles que se renuevan cada semana. Se instala solo una de las dos.
+
 ## Enlaces
 
 - [Página principal](https://aerforu-web.netlify.app/): funciones, instalación y preguntas frecuentes.
 - [Cómo guardar tus soluciones de Acepta el Reto](https://aerforu-web.netlify.app/guia/guardar-soluciones-acepta-el-reto/): guía para descargar en un ZIP el código de tus envíos aceptados.
 - [Privacidad](https://aerforu-web.netlify.app/privacidad/): qué datos trata la web.
-- [Código fuente y descargas](https://github.com/Jaimepas77/AeRForU): repositorio público de la extensión.
-- [Incidencias y sugerencias](https://github.com/Jaimepas77/AeRForU/issues): dónde reportar errores o proponer mejoras.
+- [AeRForU: código y descargas](https://github.com/Jaimepas77/AeRForU): repositorio de la extensión original.
+- [AeRForU-AI: código y descargas](https://github.com/JuanP-G/AeRForU-AI): repositorio de la versión con más funciones.
+- [Incidencias de AeRForU](https://github.com/Jaimepas77/AeRForU/issues) y [de AeRForU-AI](https://github.com/JuanP-G/AeRForU-AI/issues): dónde reportar errores o proponer mejoras.
