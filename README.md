@@ -15,14 +15,25 @@ HTML, CSS y JavaScript estáticos, sin paso de compilación ni dependencias.
 ## Estructura
 
 ```
-index.html            Página única con todo el contenido
+index.html            Portada
+aerforu-ai/           Página de AeRForU-AI
+dificultad-problemas-acepta-el-reto/  Lista de problemas con su nivel (la rellena tools/dificultad.mjs)
+guia/, privacidad/    Guía y política de privacidad
 assets/css/styles.css Estilos, tokens de color en :root
 assets/js/main.js     Tema, animaciones de entrada, pestañas, visor, vídeo
 assets/fonts/         Fuentes woff2 (latin)
 assets/images/        Logo, iconos, imágenes sociales y capturas (showcase/)
 _headers              Cabeceras y CSP para Netlify
-robots.txt, sitemap.xml
+robots.txt, sitemap.xml, llms.txt
 ```
+
+## Actualizar la lista de dificultad
+
+```bash
+node tools/dificultad.mjs
+```
+
+Descarga los niveles de AeRForU-AI y los datos públicos de Acepta el Reto, y rellena la tabla. Después hay que subir el cambio.
 
 ## Desarrollo local
 

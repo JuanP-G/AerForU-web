@@ -462,6 +462,29 @@ footer a:hover .ic { color: var(--brand-orange); }
 .shot figcaption { font-size: 15px; color: var(--muted); }
 .cta-row { margin-top: 28px; }
 .prose strong { color: var(--ink); }
+.prose h3 { font-size: 20px; margin-top: 26px; }
+.prose .pasos { list-style: decimal; padding-left: 22px; display: grid; gap: 8px; }
+.prose.ancha { max-width: none; }
+.prose.ancha > p, .prose.ancha > ul { max-width: 760px; }
+.tabla { margin-top: 18px; overflow-x: auto; border: 1px solid var(--line); border-radius: var(--radius); }
+.tabla table { width: 100%; border-collapse: collapse; font-size: 16px; }
+.tabla th, .tabla td { padding: 9px 14px; text-align: left; vertical-align: top; border-bottom: 1px solid var(--line); }
+.tabla tr:last-child > * { border-bottom: 0; }
+.tabla thead th { background: var(--band); color: var(--ink); white-space: nowrap; }
+.tabla td { color: var(--muted); }
+#tabla-niveles td:nth-child(5) { min-width: 240px; }
+#tabla-niveles td:nth-child(3), #tabla-niveles td:nth-child(4) { white-space: nowrap; }
+.nivel { font-weight: 700; color: var(--ink); }
+.nivel::before { content: ""; display: inline-block; width: 9px; height: 9px; margin-right: 7px; border-radius: 50%; background: #1f9d57; }
+.nivel.medio::before { background: #e6a100; }
+.nivel.dificil::before { background: #e0453a; }
+.nivel.extremo::before { background: #8b5cf6; }
+.buscador { margin-top: 18px; display: flex; flex-wrap: wrap; align-items: end; gap: 14px; color: var(--muted); }
+.buscador[hidden] { display: none; }
+.buscador label { display: grid; gap: 4px; font-size: 15px; }
+.buscador input, .buscador select { font: inherit; font-size: 16px; padding: 9px 12px; color: var(--ink); background: var(--card); border: 1px solid var(--line); border-radius: 10px; }
+.buscador input { width: min(300px, 78vw); }
+.buscador output { padding-bottom: 10px; }
 .prose .updated { font-size: 15px; margin-top: 8px; }
 .notfound { min-height: 56vh; display: grid; align-content: center; justify-items: start; gap: 8px; }
 .notfound .code { font-family: var(--font-serif); font-weight: 600; font-size: clamp(72px, 14vw, 140px); line-height: 1; color: var(--accent); }

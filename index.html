@@ -3,9 +3,9 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>AeRForU | Extensión para Acepta el Reto</title>
-    <meta name="description" content="Extensión para Acepta el Reto: muestra la dificultad de cada problema, marca tu progreso y añade categorías, estadísticas y descarga de tus envíos.">
-    <meta name="author" content="Jaime Pastrana García">
+    <title>AeRForU y AeRForU-AI | Extensión para Acepta el Reto</title>
+    <meta name="description" content="AeRForU (Acepta el Reto For You) y AeRForU-AI son extensiones gratuitas para Acepta el Reto: dificultad de cada problema, progreso, filtros y estadísticas.">
+    <meta name="author" content="Jaime Pastrana García y JuanP-G">
     <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
     <meta name="theme-color" content="#0b64a8">
     <meta name="color-scheme" content="light dark">
@@ -15,14 +15,14 @@
     <meta property="og:site_name" content="AeRForU">
     <meta property="og:locale" content="es_ES">
     <meta property="og:url" content="https://aerforu-web.netlify.app/">
-    <meta property="og:title" content="AeRForU | Extensión para Acepta el Reto">
+    <meta property="og:title" content="AeRForU y AeRForU-AI | Extensión para Acepta el Reto">
     <meta property="og:description" content="Dificultad visible, progreso marcado por colores, categorías y estadísticas en Acepta el Reto.">
     <meta property="og:image" content="https://aerforu-web.netlify.app/assets/images/og-image.png">
     <meta property="og:image:width" content="1200">
     <meta property="og:image:height" content="630">
     <meta property="og:image:alt" content="AeRForU, extensión para Acepta el Reto, junto a un listado de problemas con el progreso marcado por colores">
     <meta name="twitter:card" content="summary_large_image">
-    <meta name="twitter:title" content="AeRForU | Extensión para Acepta el Reto">
+    <meta name="twitter:title" content="AeRForU y AeRForU-AI | Extensión para Acepta el Reto">
     <meta name="twitter:description" content="Dificultad visible, progreso marcado por colores, categorías y estadísticas en Acepta el Reto.">
     <meta name="twitter:image" content="https://aerforu-web.netlify.app/assets/images/og-image.png">
     <meta name="twitter:image:alt" content="AeRForU, extensión para Acepta el Reto, junto a un listado de problemas con el progreso marcado por colores">
@@ -48,7 +48,9 @@
             "url": "https://aerforu-web.netlify.app/",
             "name": "AeRForU",
             "alternateName": [
+                "AeRForU-AI",
                 "AeRForU Acepta el Reto",
+                "Acepta el Reto For You",
                 "Acepta el Reto for u!"
             ],
             "inLanguage": "es-ES"
@@ -57,7 +59,7 @@
             "@type": "WebPage",
             "@id": "https://aerforu-web.netlify.app/#webpage",
             "url": "https://aerforu-web.netlify.app/",
-            "name": "AeRForU | Extensión para Acepta el Reto",
+            "name": "AeRForU y AeRForU-AI | Extensión para Acepta el Reto",
             "isPartOf": {
                 "@id": "https://aerforu-web.netlify.app/#website"
             },
@@ -124,7 +126,7 @@
             "description": "Extensión de navegador para Acepta el Reto basada en AeRForU, con filtros en los listados, propuestas de problemas según tu historial y niveles que se renuevan cada semana.",
             "applicationCategory": "BrowserApplication",
             "operatingSystem": "Windows, macOS, Linux",
-            "url": "https://aerforu-web.netlify.app/#versiones",
+            "url": "https://aerforu-web.netlify.app/aerforu-ai/",
             "downloadUrl": "https://github.com/JuanP-G/AeRForU-AI/archive/refs/heads/main.zip",
             "image": "https://aerforu-web.netlify.app/assets/images/logo-512.png",
             "screenshot": [
@@ -448,6 +450,7 @@
                             <span class="dl-badge"><svg class="ic" aria-hidden="true"><use href="#i-download"/></svg></span>
                             <span class="dl-text">Descargar AeRForU-AI<small>ZIP · versión <span data-version-ai>1.1.0</span></small></span>
                         </a>
+                        <a class="version-code" href="/aerforu-ai/">Más sobre AeRForU-AI</a>
                         <a class="version-code" href="https://github.com/JuanP-G/AeRForU-AI" target="_blank" rel="noopener"><svg class="ic ic-fill" aria-hidden="true"><use href="#i-github"/></svg>Ver el código</a>
                     </article>
                 </div>
@@ -671,6 +674,28 @@
             </div>
         </section>
 
+        <section class="section" id="recursos">
+            <div class="shell">
+                <div class="section-head reveal">
+                    <span class="kicker">Recursos</span>
+                    <h2>Para entrenar en Acepta el Reto</h2>
+                    <p class="sub">Una lista para elegir problemas y una guía para no perder tu código.</p>
+                </div>
+                <div class="cards two">
+                    <article class="card reveal d0">
+                        <span class="tile"><svg class="ic" aria-hidden="true"><use href="#i-chart"/></svg></span>
+                        <h4><a href="/dificultad-problemas-acepta-el-reto/">Dificultad de los problemas</a></h4>
+                        <p>El nivel de más de 750 problemas, con buscador y los más fáciles de cada tema para empezar.</p>
+                    </article>
+                    <article class="card reveal d1">
+                        <span class="tile"><svg class="ic" aria-hidden="true"><use href="#i-download"/></svg></span>
+                        <h4><a href="/guia/guardar-soluciones-acepta-el-reto/">Cómo guardar tus soluciones</a></h4>
+                        <p>Guía para descargar en un ZIP el código de todos tus envíos aceptados.</p>
+                    </article>
+                </div>
+            </div>
+        </section>
+
         <section class="section" id="preguntas">
             <div class="shell">
                 <div class="section-head reveal">
@@ -759,6 +784,8 @@
                         <li><a href="https://github.com/Jaimepas77/AeRForU/issues" target="_blank" rel="noopener"><svg class="ic" aria-hidden="true"><use href="#i-bug"/></svg>Errores de AeRForU</a></li>
                         <li><a href="https://github.com/JuanP-G/AeRForU-AI/issues" target="_blank" rel="noopener"><svg class="ic" aria-hidden="true"><use href="#i-bug"/></svg>Errores de AeRForU-AI</a></li>
                         <li><a href="./guia/guardar-soluciones-acepta-el-reto/"><svg class="ic" aria-hidden="true"><use href="#i-archive"/></svg>Guardar tus soluciones</a></li>
+                        <li><a href="/dificultad-problemas-acepta-el-reto/"><svg class="ic" aria-hidden="true"><use href="#i-chart"/></svg>Dificultad de los problemas</a></li>
+                        <li><a href="/aerforu-ai/"><svg class="ic" aria-hidden="true"><use href="#i-idea"/></svg>Sobre AeRForU-AI</a></li>
                         <li><a href="./privacidad/"><svg class="ic" aria-hidden="true"><use href="#i-shield"/></svg>Privacidad</a></li>
                     </ul>
                 </nav>
