@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Acepta el Reto: ejercicios resueltos en Java y C++</title>
+    <meta name="description" content="Tres ejercicios resueltos en Java y C++, uno por cada forma de leer los datos en Acepta el Reto, y qué hacer si buscas la solución de un problema.">
+    <meta name="author" content="JuanP-G">
+    <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+    <meta name="theme-color" content="#0b64a8">
+    <meta name="color-scheme" content="light dark">
+    <link rel="canonical" href="https://aerforu-web.netlify.app/guia/ejercicios-resueltos-acepta-el-reto/">
+    <meta property="og:type" content="article">
+    <meta property="og:site_name" content="AeRForU">
+    <meta property="og:locale" content="es_ES">
+    <meta property="og:url" content="https://aerforu-web.netlify.app/guia/ejercicios-resueltos-acepta-el-reto/">
+    <meta property="og:title" content="Acepta el Reto: ejercicios resueltos en Java y C++">
+    <meta property="og:description" content="Tres ejercicios resueltos en Java y C++, uno por cada forma de leer los datos en Acepta el Reto, y qué hacer si buscas la solución de un problema.">
+    <meta property="og:image" content="https://aerforu-web.netlify.app/assets/images/og-image.png">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="AeRForU, extensión para Acepta el Reto">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Acepta el Reto: ejercicios resueltos en Java y C++">
+    <meta name="twitter:description" content="Tres ejercicios resueltos en Java y C++, uno por cada forma de leer los datos en Acepta el Reto, y qué hacer si buscas la solución de un problema.">
+    <meta name="twitter:image" content="https://aerforu-web.netlify.app/assets/images/og-image.png">
+    <meta name="twitter:image:alt" content="AeRForU, extensión para Acepta el Reto">
+    <link rel="icon" href="/assets/images/favicon.ico" sizes="any">
+    <link rel="icon" type="image/png" sizes="32x32" href="/assets/images/icon32.png">
+    <link rel="apple-touch-icon" href="/assets/images/logo-192.png">
+    <link rel="manifest" href="/site.webmanifest">
+    <script src="/assets/js/theme-init.js"></script>
+    <link rel="stylesheet" href="/assets/css/styles.css">
+    <script type="module" src="/assets/js/main.js"></script>
+    <script type="application/ld+json">
+{
+    "@context": "https://schema.org",
+    "@graph": [
+        {
+            "@type": "BreadcrumbList",
+            "itemListElement": [
+                {
+                    "@type": "ListItem",
+                    "position": 1,
+                    "name": "Inicio",
+                    "item": "https://aerforu-web.netlify.app/"
+                },
+                {
+                    "@type": "ListItem",
+                    "position": 2,
+                    "name": "Ejercicios resueltos",
+                    "item": "https://aerforu-web.netlify.app/guia/ejercicios-resueltos-acepta-el-reto/"
+                }
+            ]
+        },
+        {
+            "@type": "Article",
+            "@id": "https://aerforu-web.netlify.app/guia/ejercicios-resueltos-acepta-el-reto/#articulo",
+            "headline": "Acepta el Reto: ejercicios resueltos en Java y C++",
+            "description": "Tres ejercicios resueltos en Java y C++, uno por cada forma de leer los datos en Acepta el Reto, y qué hacer si buscas la solución de un problema.",
+            "inLanguage": "es-ES",
+            "url": "https://aerforu-web.netlify.app/guia/ejercicios-resueltos-acepta-el-reto/",
+            "mainEntityOfPage": "https://aerforu-web.netlify.app/guia/ejercicios-resueltos-acepta-el-reto/",
+            "image": "https://aerforu-web.netlify.app/assets/images/og-image.png",
+            "datePublished": "2027-01-01",
+            "dateModified": "2027-01-01",
+            "isAccessibleForFree": true,
+            "isPartOf": {
+                "@id": "https://aerforu-web.netlify.app/#website"
+            },
+            "author": {
+                "@type": "Person",
+                "name": "JuanP-G",
+                "url": "https://github.com/JuanP-G"
+            },
+            "about": {
+                "@type": "WebSite",
+                "name": "Acepta el Reto",
+                "url": "https://aceptaelreto.com/"
+            }
+        }
+    ]
+}
+    </script>
+</head>
+<body>
+    <svg class="sprite" width="0" height="0" aria-hidden="true" focusable="false">
+        <defs>
+            <symbol id="i-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2m-7.07-15.07 1.41 1.41m11.32 11.32 1.41 1.41M2 12h2m16 0h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/></symbol>
+            <symbol id="i-moon" viewBox="0 0 24 24"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/></symbol>
+        </defs>
+    </svg>
+    <a class="skip" href="#contenido">Saltar al contenido</a>
+    <div class="stripe" aria-hidden="true"></div>
+    <header class="top" id="top">
+        <div class="shell">
+            <a class="brand" href="/" aria-label="AeRForU, ir al inicio">
+                <img src="/assets/images/logo-192.png" alt="Logotipo de AeRForU" width="34" height="34">
+                AeRForU
+            </a>
+            <nav class="nav" aria-label="Principal">
+                <a class="link" href="/">Inicio</a>
+                <button class="icon-btn theme-toggle" id="themeToggle" type="button" aria-label="Cambiar entre modo claro y oscuro">
+                    <svg class="ic i-sun" aria-hidden="true"><use href="#i-sun"/></svg>
+                    <svg class="ic i-moon" aria-hidden="true"><use href="#i-moon"/></svg>
+                </button>
+            </nav>
+        </div>
+    </header>
+
+    <main id="contenido">
+        <div class="shell page">
+            <article class="prose">
+                <nav class="crumbs" aria-label="Ruta de navegación">
+                    <a href="/">Inicio</a>
+                    <span aria-hidden="true">/</span>
+                    <span aria-current="page">Ejercicios resueltos</span>
+                </nav>
+<h1>Acepta el Reto: ejercicios resueltos en Java y C++</h1>
+<p class="updated">Guía de la web de AeRForU, que no es oficial de <a href="https://aceptaelreto.com">Acepta el Reto</a>. Actualizada el 1 de enero de 2027.</p>
+<p>Aquí tienes tres ejercicios resueltos y explicados, uno por cada forma en que Acepta el Reto entrega los datos. Con esas tres plantillas puedes leer la entrada de casi cualquier problema y centrarte en resolverlo.</p>
+<p>Esta página <strong>no es una colección de soluciones</strong> de los problemas del juez. Si has llegado buscando la de uno concreto, ve a <a href="#atascado">qué hacer si te atascas</a>.</p>
+
+<h2>1. Número de casos al principio</h2>
+<p>Es el problema <a href="https://aceptaelreto.com/problem/statement.php?id=595">595, ¿En qué volumen?</a>, el que usa el propio juez para enseñar a empezar. Los problemas se guardan en volúmenes de cien, y hay que decir en cuál está cada uno. Como el volumen 1 va del 100 al 199, basta con la división entera entre 100.</p>
+<h3>En Java</h3>
+<pre tabindex="0"><code>import java.util.Scanner;
+
+public class Volumen {
+    public static void main(String[] args) {
+        Scanner in = new Scanner(System.in);
+        int casos = in.nextInt();
+        for (int i = 0; i &lt; casos; i++) {
+            int problema = in.nextInt();
+            System.out.println(problema / 100);
+        }
+    }
+}</code></pre>
+<h3>En C++</h3>
+<pre tabindex="0"><code>#include &lt;iostream&gt;
+using namespace std;
+
+int main() {
+    int casos, problema;
+    cin &gt;&gt; casos;
+    for (int i = 0; i &lt; casos; i++) {
+        cin &gt;&gt; problema;
+        cout &lt;&lt; problema / 100 &lt;&lt; '\n';
+    }
+    return 0;
+}</code></pre>
+<p>Con la entrada <code>2</code>, <code>100</code> y <code>306</code> escribe <code>1</code> y <code>3</code>.</p>
+
+<h2>2. Un valor especial marca el final</h2>
+<p>Ejercicio propio: llegan números, uno por línea, y hay que decir si cada uno es par o impar. El 0 indica que no hay más y no se procesa. La clave es leer un número antes del bucle y otro al final de cada vuelta.</p>
+<h3>En Java</h3>
+<pre tabindex="0"><code>import java.util.Scanner;
+
+public class Paridad {
+    public static void main(String[] args) {
+        Scanner in = new Scanner(System.in);
+        int n = in.nextInt();
+        while (n != 0) {
+            System.out.println(n % 2 == 0 ? "PAR" : "IMPAR");
+            n = in.nextInt();
+        }
+    }
+}</code></pre>
+<h3>En C++</h3>
+<pre tabindex="0"><code>#include &lt;iostream&gt;
+using namespace std;
+
+int main() {
+    int n;
+    cin &gt;&gt; n;
+    while (n != 0) {
+        cout &lt;&lt; (n % 2 == 0 ? "PAR" : "IMPAR") &lt;&lt; '\n';
+        cin &gt;&gt; n;
+    }
+    return 0;
+}</code></pre>
+<p>Si no detectas bien ese final, el programa sigue esperando datos que no existen y acaba en TLE o en RTE.</p>
+
+<h2>3. Hasta que se acaba la entrada</h2>
+<p>Ejercicio propio: cada línea trae dos números y hay que escribir su suma, sin saber cuántas líneas hay. Java pregunta antes de leer con <code>hasNextLong()</code>; C++ intenta leer y comprueba si ha podido.</p>
+<h3>En Java</h3>
+<pre tabindex="0"><code>import java.util.Scanner;
+
+public class Suma {
+    public static void main(String[] args) {
+        Scanner in = new Scanner(System.in);
+        while (in.hasNextLong()) {
+            long a = in.nextLong();
+            long b = in.nextLong();
+            System.out.println(a + b);
+        }
+    }
+}</code></pre>
+<h3>En C++</h3>
+<pre tabindex="0"><code>#include &lt;iostream&gt;
+using namespace std;
+
+int main() {
+    long long a, b;
+    while (cin &gt;&gt; a &gt;&gt; b) {
+        cout &lt;&lt; a + b &lt;&lt; '\n';
+    }
+    return 0;
+}</code></pre>
+<p>Para probarlo a mano, termina la entrada con Ctrl+Z e Intro en Windows, o con Ctrl+D en Linux y Mac.</p>
+
+<h2>Leer más rápido en Java</h2>
+<p><code>Scanner</code> es cómodo pero lento. Si un problema trae muchos datos y recibes un TLE con un algoritmo que debería bastar, lee con <code>BufferedReader</code> y escribe todo junto al final:</p>
+<pre tabindex="0"><code>import java.io.BufferedReader;
+import java.io.IOException;
+import java.io.InputStreamReader;
+import java.util.StringTokenizer;
+
+public class Rapida {
+    public static void main(String[] args) throws IOException {
+        BufferedReader in = new BufferedReader(new InputStreamReader(System.in));
+        StringBuilder salida = new StringBuilder();
+        int casos = Integer.parseInt(in.readLine().trim());
+        for (int i = 0; i &lt; casos; i++) {
+            StringTokenizer linea = new StringTokenizer(in.readLine());
+            int a = Integer.parseInt(linea.nextToken());
+            int b = Integer.parseInt(linea.nextToken());
+            salida.append(a + b).append('\n');
+        }
+        System.out.print(salida);
+    }
+}</code></pre>
+
+<h2>Cosas del juez que conviene saber</h2>
+<ul>
+    <li><strong>Java 7.</strong> Es la versión que indica la ayuda del juez. No compilan las expresiones lambda, los <em>streams</em>, <code>var</code>, <code>List.of</code> ni <code>"a".repeat(3)</code>.</li>
+    <li><strong>C++11.</strong> Puedes usar <code>auto</code> y el <code>for</code> por rangos, pero no lo que llegó después, como <code>auto [a, b]</code>.</li>
+    <li><strong>32 bits.</strong> En C y C++, <code>long</code> ocupa lo mismo que <code>int</code>. Para números de más de 2.147.483.647 usa <code>long long</code>; en Java basta con <code>long</code>.</li>
+    <li><strong>El nombre de la clase da igual,</strong> pero tiene que ser pública y no llevar tildes.</li>
+    <li><strong>Usa <code>'\n'</code> en lugar de <code>endl</code></strong> para los saltos de línea en C++: lo recomienda el propio juez.</li>
+</ul>
+
+<h2 id="atascado">Qué hacer si buscas la solución de un problema</h2>
+<p>Acepta el Reto no publica soluciones y nadie puede ver el código de los demás. En GitHub hay gente que sube las suyas, pero copiarlas no te enseña a resolver el siguiente, y en una asignatura puede costarte el suspenso. Antes de eso, prueba esto:</p>
+<ol class="steps-list">
+    <li><strong>Mira el veredicto.</strong> Un WA y un TLE se arreglan de formas distintas. Aquí está <a href="/guia/veredictos-acepta-el-reto/">qué significa cada uno</a>.</li>
+    <li><strong>Prueba los extremos.</strong> El número más pequeño, el más grande, un solo elemento, todos iguales.</li>
+    <li><strong>Pide la pista.</strong> Con algunos WA, el juez ofrece un botón «¡Dame una pista!» en la página del envío. Solo sale si reconoce el error. <a href="https://aceptaelreto.com/doc/hints.php">Cómo funcionan las pistas</a>.</li>
+    <li><strong>Mira de qué tema es.</strong> Saber que es de ordenación o de búsqueda suele bastar para arrancar. Está en la <a href="/dificultad-problemas-acepta-el-reto/">lista de problemas</a>.</li>
+    <li><strong>Haz antes uno más fácil del mismo tema</strong> y vuelve después.</li>
+</ol>
+<p>Las extensiones <a href="/">AeRForU y AeRForU-AI</a> enseñan los temas y los problemas parecidos dentro del propio enunciado. Y si quieres guardar tus soluciones o subirlas a tu GitHub, puedes <a href="/guia/guardar-soluciones-acepta-el-reto/">descargarlas todas en un ZIP</a>.</p>
+            </article>
+        </div>
+    </main>
+
+    <footer class="simple-foot">
+        <div class="shell">
+            <span><a href="/">Inicio</a> &middot; <a href="/aerforu-ai/">AeRForU-AI</a> &middot; <a href="/dificultad-problemas-acepta-el-reto/">Dificultad de los problemas</a> &middot; <a href="/guia/acepta-el-reto/">Cómo empezar</a> &middot; <a href="/guia/ejercicios-resueltos-acepta-el-reto/">Ejercicios resueltos</a> &middot; <a href="/guia/veredictos-acepta-el-reto/">Veredictos</a> &middot; <a href="/guia/acepta-el-reto-python/">Python</a> &middot; <a href="/guia/guardar-soluciones-acepta-el-reto/">Guardar tus soluciones</a> &middot; <a href="/privacidad/">Privacidad</a></span>
+        </div>
+    </footer>
+</body>
+</html>

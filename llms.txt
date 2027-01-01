@@ -14,12 +14,18 @@ AeRForU significa «Acepta el Reto For You». Hay dos versiones y se instala sol
 - Instalación: no están en la Chrome Web Store. Se descarga el ZIP, se descomprime, se activa el modo de desarrollador en chrome://extensions y se pulsa «Cargar descomprimida».
 - Privacidad: no guardan contraseñas. AeRForU-AI guarda en el navegador un resumen de los envíos y consulta Acepta el Reto, GitHub y AeR Stats.
 - Niveles: de 0 a 100. Fácil hasta 50, medio hasta 77, difícil hasta 94 y extremo desde 95. Son una estimación hecha con los datos públicos del juez, no un dato oficial.
+- Sobre el juez: Acepta el Reto lo crearon profesores de la Facultad de Informática de la UCM y abrió en febrero de 2014. Admite C, C++ y Java, no Python.
+- Veredictos: de 1.159.345 envíos a los 771 problemas publicados (1 de enero de 2027), el 38,3 % son aceptados, el 30,1 % respuesta incorrecta, el 11,8 % error de ejecución y el 9,0 % tiempo superado.
 
 ## Páginas
 
 - [Página principal](https://aerforu-web.netlify.app/): las dos versiones, funciones, instalación y preguntas frecuentes.
 - [AeRForU-AI](https://aerforu-web.netlify.app/aerforu-ai/): qué añade y en qué se diferencia de AeRForU.
 - [Dificultad de los problemas de Acepta el Reto](https://aerforu-web.netlify.app/dificultad-problemas-acepta-el-reto/): lista de problemas con su nivel, sus temas y por dónde empezar.
+- [Acepta el Reto: qué es y cómo empezar](https://aerforu-web.netlify.app/guia/acepta-el-reto/): lenguajes admitidos (C, C++ y Java), cómo enviar una solución y diez problemas para principiantes.
+- [Ejercicios resueltos en Java y C++](https://aerforu-web.netlify.app/guia/ejercicios-resueltos-acepta-el-reto/): una plantilla explicada por cada forma de leer la entrada y qué hacer al atascarse.
+- [Veredictos de Acepta el Reto](https://aerforu-web.netlify.app/guia/veredictos-acepta-el-reto/): qué significan AC, WA, RTE, TLE, CE, MLE, PE, RF y OLE, con qué frecuencia salen y cómo arreglarlos.
+- [¿Se puede usar Python en Acepta el Reto?](https://aerforu-web.netlify.app/guia/acepta-el-reto-python/): no; cómo practicar con Python y pasar la solución a Java o C++.
 - [Cómo guardar tus soluciones de Acepta el Reto](https://aerforu-web.netlify.app/guia/guardar-soluciones-acepta-el-reto/): guía para descargar en un ZIP el código de tus envíos aceptados.
 - [Privacidad](https://aerforu-web.netlify.app/privacidad/): qué datos trata la web.
 
