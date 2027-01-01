@@ -27,6 +27,7 @@
     <meta name="twitter:image:alt" content="AeRForU, extensión para Acepta el Reto">
     <link rel="icon" href="/assets/images/favicon.ico" sizes="any">
     <link rel="icon" type="image/png" sizes="32x32" href="/assets/images/icon32.png">
+    <link rel="icon" type="image/png" sizes="192x192" href="/assets/images/logo-192.png">
     <link rel="apple-touch-icon" href="/assets/images/logo-192.png">
     <link rel="manifest" href="/site.webmanifest">
     <script src="/assets/js/theme-init.js"></script>
@@ -48,7 +49,7 @@
                 "name": "Cómo guardar tus soluciones de Acepta el Reto",
                 "description": "Descarga en un ZIP el código de todos tus envíos aceptados de Acepta el Reto con la extensión AeRForU.",
                 "inLanguage": "es",
-                "image": "https://aerforu-web.netlify.app/assets/images/showcase/descarga.webp",
+                "image": "https://aerforu-web.netlify.app/assets/images/showcase/boton-descarga.webp",
                 "tool": [
                     { "@type": "HowToTool", "name": "Extensión AeRForU" },
                     { "@type": "HowToTool", "name": "Navegador basado en Chromium (Chrome, Edge, Brave u Opera)" }
@@ -58,7 +59,7 @@
                         "@type": "HowToStep",
                         "position": 1,
                         "name": "Inicia sesión en Acepta el Reto",
-                        "text": "Entra en aceptaelreto.com con tu cuenta y marca la opción «Recordarme» al iniciar sesión."
+                        "text": "Entra en aceptaelreto.com con tu cuenta y marca la opción «Recordar usuario» al iniciar sesión."
                     },
                     {
                         "@type": "HowToStep",
@@ -69,8 +70,8 @@
                     {
                         "@type": "HowToStep",
                         "position": 3,
-                        "name": "Pulsa Download AC Submissions",
-                        "text": "En la sección Download Problems del panel, pulsa el botón Download AC Submissions."
+                        "name": "Pulsa el botón de descarga",
+                        "text": "En AeRForU-AI, pulsa Descargar mis soluciones. En AeRForU, pulsa Download AC Submissions."
                     },
                     {
                         "@type": "HowToStep",
@@ -125,27 +126,27 @@
                     <span aria-current="page">Guardar tus soluciones</span>
                 </nav>
                 <h1>Cómo guardar tus soluciones de Acepta el Reto</h1>
-                <p class="updated">Actualizado el 31 de diciembre de 2026.</p>
+                <p class="updated">Actualizado el 1 de enero de 2027.</p>
                 <p>Si llevas tiempo resolviendo problemas en Acepta el Reto, tu código está repartido por la web, un problema tras otro. Con la extensión AeRForU puedes descargarlo todo de una vez: un ZIP con el código de cada problema que has resuelto, listo para guardar en tu equipo o subir a tu propio repositorio.</p>
 
                 <h2>Qué necesitas</h2>
                 <ul>
                     <li>La extensión AeRForU instalada, o AeRForU-AI, que hace esta copia igual. Si aún no la tienes, sigue los <a href="/#instalacion">cuatro pasos de instalación</a>.</li>
                     <li>Un navegador basado en Chromium: Chrome, Edge, Brave u Opera.</li>
-                    <li>Una sesión iniciada en aceptaelreto.com con la opción «Recordarme» marcada.</li>
+                    <li>Una sesión iniciada en aceptaelreto.com con la opción «Recordar usuario» marcada.</li>
                 </ul>
 
                 <h2>Pasos para descargar tus envíos aceptados</h2>
                 <ol class="steps-list">
-                    <li><strong>Inicia sesión en Acepta el Reto.</strong> Entra en aceptaelreto.com con tu cuenta y marca «Recordarme» al iniciar sesión.</li>
+                    <li><strong>Inicia sesión en Acepta el Reto.</strong> Entra en aceptaelreto.com con tu cuenta y marca «Recordar usuario» al iniciar sesión.</li>
                     <li><strong>Abre el panel de AeRForU.</strong> Con la pestaña de Acepta el Reto activa, pulsa el icono de AeRForU en la barra de extensiones del navegador.</li>
-                    <li><strong>Pulsa «Download AC Submissions».</strong> Está en la sección <em>Download Problems</em> del panel.</li>
+                    <li><strong>Pulsa el botón de descarga.</strong> En AeRForU-AI se llama «Descargar mis soluciones» y en AeRForU, «Download AC Submissions». No cierres el panel hasta que termine.</li>
                     <li><strong>Guarda el archivo.</strong> Cuando termina la recopilación, el navegador te pide dónde guardar <code>submissions.zip</code>. Elige una carpeta y confirma.</li>
                     <li><strong>Descomprime el ZIP.</strong> Dentro tienes un fichero de código por cada problema resuelto.</li>
                 </ol>
                 <figure class="shot">
-                    <img src="/assets/images/showcase/descarga.webp" alt="Botón Download AC Submissions del panel de la extensión AeRForU" width="400" height="171" loading="lazy">
-                    <figcaption>El botón de descarga en el panel de la extensión.</figcaption>
+                    <img src="/assets/images/showcase/boton-descarga.webp" alt="Botón Descargar mis soluciones del panel de AeRForU-AI" width="340" height="117" loading="lazy">
+                    <figcaption>El botón de descarga en el panel de AeRForU-AI.</figcaption>
                 </figure>
 
                 <h2>Qué contiene el ZIP</h2>
@@ -159,7 +160,7 @@
 
                 <h2>Si la descarga falla</h2>
                 <ul>
-                    <li><strong>Comprueba la sesión.</strong> Tienes que estar identificado en Acepta el Reto y haber marcado «Recordarme». Si la cookie de sesión caduca, la descarga falla: vuelve a iniciar sesión e inténtalo de nuevo.</li>
+                    <li><strong>Comprueba la sesión.</strong> Tienes que estar identificado en Acepta el Reto y haber marcado «Recordar usuario». Si la cookie de sesión caduca, la descarga falla: vuelve a iniciar sesión e inténtalo de nuevo.</li>
                     <li><strong>Usa la pestaña de Acepta el Reto.</strong> El panel de la extensión lee la sesión de la pestaña activa, así que ábrelo con aceptaelreto.com en primer plano.</li>
                     <li><strong>Reporta el problema.</strong> Si sigue sin funcionar, abre una incidencia en el repositorio de tu versión, <a href="https://github.com/Jaimepas77/AeRForU/issues" target="_blank" rel="noopener">AeRForU</a> o <a href="https://github.com/JuanP-G/AeRForU-AI/issues" target="_blank" rel="noopener">AeRForU-AI</a>, indicando tu navegador y su versión.</li>
                 </ul>
